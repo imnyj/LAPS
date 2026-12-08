@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+.ruff_cache/
+data/runs*/
+data/calib*/
+data/predictor/
+data/stats/
+data/t4cam/
+data/zone_events/
+data/phase/
+figures/

@@ -1,0 +1,90 @@
+name,value
+EarlySub bh GB,15.38
+PullOnly bh GB,15.15
+PullOnly late %,0.98
+Proposed bh GB,15.06
+Oracle bh GB,15.22
+Proposed late %,0.05
+Proposed vs EarlySub save %,2.2
+Proposed vs PullOnly extra %,-0.43
+Proposed bh eps0.001 GB,15.06
+Proposed bh eps0.1 GB,15.05
+Proposed late eps0.1 %,0.28
+StatBound late %,0.97
+ReA late min %,44.0
+ReA late max %,52.0
+RSUC bh min GB,48.0
+RSUC bh max GB,95.0
+Proposed T4 data GB,14.77
+Proposed T3 data GB,0.26
+EarlySub T3 data GB,0.6
+Proposed ctrl GB,0.024
+PullOnly ctrl GB,0.28
+PullOnly T4 data GB,14.62
+PullOnly late T4 %,1.56
+push T4 min %,100.0
+push T4 max %,100.0
+push T3 d2.5 %,69.5
+push T3 d>=10 min %,5.6
+push T3 d>=10 max %,8.5
+push T2 max %,4.9
+Proposed ctrl k,241.0
+Proposed PullReq k,157.0
+Proposed PredUpdate k,34.0
+Proposed Notify k,35.0
+pull schemes ctrl min M,2.77
+pull schemes ctrl max M,2.83
+PredUpdate MB,3.4
+T3 saved MB,339.0
+T3only ar1.5 eps0.01 save T3 %,0.14
+T3only ar1.5 eps0.01 save total %,-0.02
+T3only ar1.5 eps0.01 save total lo %,-0.03
+T3only ar1.5 eps0.01 save total hi %,-0.0
+T3only ar3 eps0.01 save T3 %,56.72
+T3only ar3 eps0.01 save total %,2.2
+T3only ar3 eps0.01 save total lo %,2.14
+T3only ar3 eps0.01 save total hi %,2.26
+T3only ar5 eps0.01 save T3 %,75.31
+T3only ar5 eps0.01 save total %,2.99
+T3only ar5 eps0.01 save total lo %,2.91
+T3only ar5 eps0.01 save total hi %,3.06
+T3only ar1.5 eps0.1 save T3 %,0.27
+T3only ar1.5 eps0.1 save total %,0.03
+T3only ar1.5 eps0.1 save total lo %,-0.0
+T3only ar1.5 eps0.1 save total hi %,0.06
+T3only ar3 eps0.1 save T3 %,57.86
+T3only ar3 eps0.1 save total %,2.28
+T3only ar3 eps0.1 save total lo %,2.21
+T3only ar3 eps0.1 save total hi %,2.36
+T3only ar5 eps0.1 save T3 %,76.51
+T3only ar5 eps0.1 save total %,3.07
+T3only ar5 eps0.1 save total lo %,2.98
+T3only ar5 eps0.1 save total hi %,3.16
+heat save T3 min %,49.3
+heat save T3 max %,59.2
+heat save T3 v10 %,58.3
+heat save T3 v70 %,55.4
+heat envs late<=eps,97.0
+heat envs all layers <=eps,97.0
+d2.5v10 late all %,1.11
+d2.5v10 late T3 %,3.82
+d2.5v10 save total %,7.18
+max save total %,7.18
+Proposed late T4 base,2.8e-06
+eps share T3 d2.5 %,76.0
+push T3 v10 %,3.3
+push T3 v70 %,21.0
+T3only ar1.5 push T3 %,97.7
+T3only ar1.5 late T3 %,0.0
+T3only ar1.5 viol T3 P,3.6e-05
+T3only ar1.5 viol T3 E,3.6e-05
+T3only ar3 push T3 %,13.2
+T3only ar3 late T3 %,0.18
+T3only ar3 viol T3 P,3.7e-05
+T3only ar3 viol T3 E,3.6e-05
+T3only ar5 push T3 %,12.8
+T3only ar5 late T3 %,0.17
+T3only ar5 viol T3 P,3.6e-05
+T3only ar5 viol T3 E,3.6e-05
+Proposed minus PullOnly GB,-0.1
+late ratio PullOnly/Proposed,19.7

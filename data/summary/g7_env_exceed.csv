@@ -1,0 +1,13 @@
+eps,method,n_env,env_late_all_gt_eps,env_any_layer_gt_eps
+0.001,Proposed,98,1,22
+0.001,ProposedMean,98,15,52
+0.005,Proposed,98,1,2
+0.005,ProposedMean,98,7,14
+0.01,Proposed,98,1,1
+0.01,ProposedMean,98,6,10
+0.02,Proposed,98,0,1
+0.02,ProposedMean,98,0,7
+0.05,Proposed,98,0,1
+0.05,ProposedMean,98,0,3
+0.1,Proposed,98,0,1
+0.1,ProposedMean,98,0,1
